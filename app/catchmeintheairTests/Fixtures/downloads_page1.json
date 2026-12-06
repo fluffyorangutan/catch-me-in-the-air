@@ -1,0 +1,26 @@
+[
+  {
+    "id": "FIXTUREID0001",
+    "filename": "Fixture Film One (2024) 2160p DV HDR10.mkv",
+    "mimeType": "video/x-matroska",
+    "filesize": 53687091200,
+    "link": "https://real-debrid.com/d/FIXTUREID0001",
+    "host": "real-debrid.com",
+    "chunks": 16,
+    "download": "https://fixture.download.real-debrid.com/d/FIXTUREID0001/Fixture.Film.One.mkv",
+    "streamable": 1,
+    "generated": "2026-11-12T16:51:35.000Z"
+  },
+  {
+    "id": "FIXTUREID0002",
+    "filename": "Fixture Film Two 1080p.mp4",
+    "mimeType": "video/mp4",
+    "filesize": 2147483648,
+    "link": "https://real-debrid.com/d/FIXTUREID0002",
+    "host": "real-debrid.com",
+    "chunks": 8,
+    "download": "https://fixture.download.real-debrid.com/d/FIXTUREID0002/Fixture.Film.Two.mp4",
+    "streamable": 1,
+    "generated": "2026-11-01T08:00:00.000Z"
+  }
+]

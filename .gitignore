@@ -1,0 +1,39 @@
+# build products
+build/
+DerivedData/
+.build/
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# xcode user state
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+
+# swiftpm
+.swiftpm/
+app/catchmeintheair.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/configuration/
+
+# screenshots
+reference/shots/
+
+# media
+*.mkv
+*.mp4
+*.mov
+
+.DS_Store
+
+# more media
+*.m4v
+*.ts
+*.m2ts
+*.avi
+*.webm
+
+# python
+__pycache__/
+*.pyc
