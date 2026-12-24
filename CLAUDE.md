@@ -1,8 +1,8 @@
-# catch me in the air · anchor
+# watch us glow · anchor
 
 **What it is.** A native Apple TV app that plays the video files in a debrid service account with real Dolby Vision and HDR10. Open source. Started 12 nov 2026.
 
-**Name.** catch me in the air (Nevil, 19 nov 2026, D-09). Replaces "ipod touch" (D-07). Renamed 27 nov 2026. The bundle id `local.ipodtouch` and the Keychain service keep the old name on purpose: do not change them without his ruling. **Licence of our code:** MIT (D-10).
+**Name.** watch us glow (Nevil, 14 dec 2026, D-14). Was catch me in the air (D-09), before that ipod touch (D-07). The code name is `watchusglow`. The bundle id `local.ipodtouch` and the Keychain service keep the old name on purpose: do not change them without his ruling. **Licence of our code:** MIT (D-10).
 
 **Money.** Free to build (D-08). No paid Apple programme, no paid licence. D-08 covers the build and signing path only. Each user brings a debrid service account and its cost.
 
@@ -29,8 +29,8 @@
 ## gotchas
 
 - **Xcode path.** If `xcode-select` points at the Command Line Tools, put `export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer` before every `xcodebuild` or `xcrun`. Do not use sudo.
-- **The Team ID line stays out of git.** Xcode writes `DEVELOPMENT_TEAM` into `app/catchmeintheair.xcodeproj/project.pbxproj`. This repo goes public. Do not commit that line without his yes.
-- **Free Apple ID signing.** The app on the TV stops after 7 days. A reinstall from the Mac renews it. No TestFlight, no App Store.
+- **The Team ID line stays out of git.** Xcode writes `DEVELOPMENT_TEAM` into `app/watchusglow.xcodeproj/project.pbxproj`. This repo goes public. Do not commit that line without his yes.
+- **Free Apple ID signing.** The app on the TV stops after 7 days. A reinstall from the Mac renews it: `tools/renew.sh`, or by itself with `tools/timer.sh on` (D-12). After a code change, run `tools/timer.sh on` again, or the timer installs the old code. No TestFlight, no App Store.
 - **Disk.** Check `df -h /System/Volumes/Data` before a large build.
 - **Outside code.** Read code from the web before a build of it. Ask Nevil before a build of new outside code.
 - **Debrid service.** The app needs an account at a debrid service. It is written against the Real-Debrid API. It lists and plays the files in the signed-in account. It does not search for films. No relay server; the terms forbid one.

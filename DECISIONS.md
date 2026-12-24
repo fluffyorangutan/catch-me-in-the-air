@@ -2,6 +2,15 @@
 
 Append-only. Newest at top. Nevil's rulings only, in his words where on file.
 
+## D-14 · 14 dec 2026 · the project is called watch us glow
+"actually, rename the whole project to watch us glow". Replaces catch me in the air (D-09). The app name on the TV, the targets, the scheme, the Xcode project, the source folders and the timer files say it. Code name `watchusglow`. Kept on purpose: the bundle ids `local.ipodtouch` and `local.ipodtouch.tests`, and the Keychain service `local.ipodtouch.realdebrid`, so the sign-in survives.
+
+## D-13 · 14 dec 2026 · ready for the public repo
+"just do all of your picks". (1) The public repo starts with a fresh history, never the old one. (2) The licence holder line stays `Copyright (c) 2026 Nevil Hitesh`. (3) The `DEVELOPMENT_TEAM` line is never committed.
+
+## D-12 · 14 dec 2026 · the Mac renews the 7 days
+"A" (his pick between A, a silent timer on the Mac, cost 0, and B, the Apple Developer Program, US$99 a year). D-08 holds: no paid account.
+
 ## D-11 · 27 nov 2026 · the folder takes the name
 "Quit, rename folder" (his pick on a two-button question: rename the folder too, or keep it). The folder is `catch me in the air`. The rename of D-09 was made the same day.
 

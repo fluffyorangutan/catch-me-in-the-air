@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A10000000000000000000401"
-               BuildableName = "catchmeintheair.app"
-               BlueprintName = "catchmeintheair"
-               ReferencedContainer = "container:catchmeintheair.xcodeproj">
+               BuildableName = "watchusglow.app"
+               BlueprintName = "watchusglow"
+               ReferencedContainer = "container:watchusglow.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A10000000000000000000402"
-               BuildableName = "catchmeintheairTests.xctest"
-               BlueprintName = "catchmeintheairTests"
-               ReferencedContainer = "container:catchmeintheair.xcodeproj">
+               BuildableName = "watchusglowTests.xctest"
+               BlueprintName = "watchusglowTests"
+               ReferencedContainer = "container:watchusglow.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A10000000000000000000401"
-            BuildableName = "catchmeintheair.app"
-            BlueprintName = "catchmeintheair"
-            ReferencedContainer = "container:catchmeintheair.xcodeproj">
+            BuildableName = "watchusglow.app"
+            BlueprintName = "watchusglow"
+            ReferencedContainer = "container:watchusglow.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A10000000000000000000401"
-            BuildableName = "catchmeintheair.app"
-            BlueprintName = "catchmeintheair"
-            ReferencedContainer = "container:catchmeintheair.xcodeproj">
+            BuildableName = "watchusglow.app"
+            BlueprintName = "watchusglow"
+            ReferencedContainer = "container:watchusglow.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

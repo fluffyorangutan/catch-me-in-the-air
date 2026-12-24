@@ -18,7 +18,7 @@ struct CreditRow: Identifiable, Hashable {
 /// Names, licences, links. Versions as resolved by Swift Package Manager for this build.
 enum Credits {
     static let rows: [CreditRow] = [
-        CreditRow(name: "catch me in the air", version: "", maker: "Nevil Hitesh", licence: "MIT", link: "",
+        CreditRow(name: "watch us glow", version: "", maker: "Nevil Hitesh", licence: "MIT", link: "",
                   notices: ["Copyright (c) 2026 Nevil Hitesh"],
                   licenceFiles: ["MIT.txt"]),
         CreditRow(name: "AetherEngine", version: "7.70.0", maker: "Vincent Herbst", licence: "LGPL-3.0 · App Store / DRM exception",

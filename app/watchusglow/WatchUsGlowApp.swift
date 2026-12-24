@@ -2,7 +2,7 @@ import SwiftUI
 import AetherEngine
 
 @main
-struct CatchMeInTheAirApp: App {
+struct WatchUsGlowApp: App {
     @StateObject private var model = AppModel()
 
     var body: some Scene {

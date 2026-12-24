@@ -17,7 +17,7 @@ struct KeychainCredentialStore: CredentialStore {
     let service: String
     let account: String
 
-    // The service name and the bundle id keep the old app name (D-09 changed the name, not these).
+    // The service name and the bundle id keep the old app name (D-09 and D-14 changed the name, not these).
     init(service: String = "local.ipodtouch.realdebrid", account: String = "credentials") {
         self.service = service
         self.account = account
