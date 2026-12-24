@@ -47,7 +47,7 @@ tools/timer.sh status    # the timer and its last log lines
 tools/timer.sh off       # stop it
 ```
 
-- The timer is a launchd agent of your user. It runs at login and every 6 hours, and installs only when 3 days or less are left.
+- The timer is a launchd agent of your user. It runs at login and every 6 hours, and installs only when 3 days or less are left. The first run installs at once, unless `renew.sh` has installed before.
 - The Mac must be on, and on the same network as the TV, at least once in those 3 days.
 - `timer.sh on` copies the project to `~/Library/Application Support/watchusglow-renew` and builds from that copy. After a code change, run it again.
 - To get a new signing, `renew.sh` deletes this app's own signing profile from Xcode's folder when 3 days or less are left.

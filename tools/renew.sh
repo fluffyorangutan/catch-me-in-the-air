@@ -1,6 +1,6 @@
 #!/bin/zsh
 # renew.sh · build, sign and install the app on the Apple TV.
-# Free Apple ID signing ends after 7 days. This run starts 7 new days.
+# Free Apple ID signing ends after 7 days. A new signing starts when 3 days or less are left.
 #
 # use:  tools/renew.sh            install when the signing has less than MIN_DAYS left
 #       tools/renew.sh --force    install now
@@ -45,7 +45,11 @@ LOCK="$WORK/lock"
 if ! mkdir "$LOCK" 2>/dev/null; then
   # The lock holds the id of its run. A lock of a dead run is taken over.
   owner=$(cat "$LOCK/pid" 2>/dev/null)
-  if [[ -n "$owner" ]] && kill -0 "$owner" 2>/dev/null; then exit 0; fi
+  if [[ -n "$owner" ]] && kill -0 "$owner" 2>/dev/null; then
+    say "busy · another run is on"
+    [[ "${1:-}" == "--force" ]] && exit 1
+    exit 0
+  fi
   print -r -- $$ > "$LOCK/pid"
 else
   print -r -- $$ > "$LOCK/pid"
@@ -66,20 +70,24 @@ if (( ! FORCE )) && [[ -f "$STAMP" ]]; then
   fi
 fi
 
-# Find the Apple TV: the first paired, physical tvOS device.
+# Find the Apple TV: a physical tvOS device, paired and reachable first.
 DEVJSON="$WORK/devices.json"
 xcrun devicectl list devices --json-output "$DEVJSON" >/dev/null 2>&1 || fail "devicectl list"
 read -r UDID STATE <<<"$(/usr/bin/python3 -I - "$DEVJSON" <<'PY'
 import json, sys
 d = json.load(open(sys.argv[1]))
+found = []
 for dev in d.get("result", {}).get("devices", []):
     hw = dev.get("hardwareProperties", {})
     if hw.get("platform") == "tvOS" and hw.get("reality") == "physical":
         cp = dev.get("connectionProperties", {})
         state = "paired" if cp.get("pairingState") == "paired" else "unpaired"
         tunnel = cp.get("tunnelState", "unknown")
-        print(hw.get("udid", ""), state + "/" + tunnel)
-        break
+        rank = (state != "paired", tunnel == "unavailable")
+        found.append((rank, hw.get("udid", ""), state + "/" + tunnel))
+if found:
+    best = min(found, key=lambda x: x[0])
+    print(best[1], best[2])
 PY
 )"
 [[ -n "${UDID:-}" ]] || fail "no Apple TV in the device list"
