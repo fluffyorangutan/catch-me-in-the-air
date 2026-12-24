@@ -14,17 +14,18 @@
 | the cleaning for the public repo (7 dec 2026) | Claude |
 | the research in reference/ | Claude, from the linked sources |
 | the app code in app/ (first build, 18 nov 2026 · fixes, 27 nov 2026) | Claude |
+| the scripts in tools/ (14 dec 2026) | Claude |
 
 ## our own code
 
 | part | licence |
 |---|---|
-| catch me in the air (was ipod touch) · the code | MIT · Copyright (c) 2026 Nevil Hitesh (D-10) · [LICENSE](LICENSE), also bundled as [LICENSES/MIT.txt](LICENSES/MIT.txt) |
-| catch me in the air · the words (README.md · the record files · briefs/ · reference/) | CC BY 4.0 · Copyright (c) 2026 Nevil Hitesh · [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) |
+| watch us glow (was catch me in the air, ipod touch) · the code | MIT · Copyright (c) 2026 Nevil Hitesh (D-10) · [LICENSE](LICENSE), also bundled as [LICENSES/MIT.txt](LICENSES/MIT.txt) |
+| watch us glow · the words (README.md · the record files · briefs/ · reference/) | CC BY 4.0 · Copyright (c) 2026 Nevil Hitesh · [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) |
 
 ## code and libraries taken in
 
-Versions as Swift Package Manager resolved them on 18 nov 2026, read off `app/catchmeintheair.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved` and the build records in the checkouts. All optional engine traits are off. Licence texts are in [LICENSES/](LICENSES/), copied from those checkouts.
+Versions as Swift Package Manager resolved them on 18 nov 2026, read off `app/watchusglow.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved` and the build records in the checkouts. All optional engine traits are off. Licence texts are in [LICENSES/](LICENSES/), copied from those checkouts.
 
 | library | version | maker | licence | link | text |
 |---|---|---|---|---|---|

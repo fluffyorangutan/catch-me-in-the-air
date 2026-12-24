@@ -13,16 +13,16 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		A10000000000000000000201 /* catchmeintheair.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = catchmeintheair.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A10000000000000000000202 /* catchmeintheairTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = catchmeintheairTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000201 /* watchusglow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = watchusglow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000202 /* watchusglowTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = watchusglowTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10000000000000000000203 /* LICENSES */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LICENSES; path = ../LICENSES; sourceTree = "<group>"; };
 		A10000000000000000000204 /* VERSION */ = {isa = PBXFileReference; lastKnownFileType = text; name = VERSION; path = ../VERSION; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A10000000000000000000301 /* catchmeintheair */ = {
+		A10000000000000000000301 /* watchusglow */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = catchmeintheair;
+			path = watchusglow;
 			sourceTree = "<group>";
 		};
 		A10000000000000000000302 /* RealDebrid */ = {
@@ -30,9 +30,9 @@
 			path = RealDebrid;
 			sourceTree = "<group>";
 		};
-		A10000000000000000000303 /* catchmeintheairTests */ = {
+		A10000000000000000000303 /* watchusglowTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = catchmeintheairTests;
+			path = watchusglowTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -59,9 +59,9 @@
 		A10000000000000000000601 = {
 			isa = PBXGroup;
 			children = (
-				A10000000000000000000301 /* catchmeintheair */,
+				A10000000000000000000301 /* watchusglow */,
 				A10000000000000000000302 /* RealDebrid */,
-				A10000000000000000000303 /* catchmeintheairTests */,
+				A10000000000000000000303 /* watchusglowTests */,
 				A10000000000000000000203 /* LICENSES */,
 				A10000000000000000000204 /* VERSION */,
 				A10000000000000000000602 /* Products */,
@@ -71,8 +71,8 @@
 		A10000000000000000000602 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A10000000000000000000201 /* catchmeintheair.app */,
-				A10000000000000000000202 /* catchmeintheairTests.xctest */,
+				A10000000000000000000201 /* watchusglow.app */,
+				A10000000000000000000202 /* watchusglowTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -80,9 +80,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A10000000000000000000401 /* catchmeintheair */ = {
+		A10000000000000000000401 /* watchusglow */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A10000000000000000000703 /* Build configuration list for PBXNativeTarget "catchmeintheair" */;
+			buildConfigurationList = A10000000000000000000703 /* Build configuration list for PBXNativeTarget "watchusglow" */;
 			buildPhases = (
 				A10000000000000000000511 /* Sources */,
 				A10000000000000000000501 /* Frameworks */,
@@ -93,20 +93,20 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				A10000000000000000000301 /* catchmeintheair */,
+				A10000000000000000000301 /* watchusglow */,
 				A10000000000000000000302 /* RealDebrid */,
 			);
-			name = catchmeintheair;
+			name = watchusglow;
 			packageProductDependencies = (
 				A10000000000000000000901 /* AetherEngine */,
 			);
-			productName = catchmeintheair;
-			productReference = A10000000000000000000201 /* catchmeintheair.app */;
+			productName = watchusglow;
+			productReference = A10000000000000000000201 /* watchusglow.app */;
 			productType = "com.apple.product-type.application";
 		};
-		A10000000000000000000402 /* catchmeintheairTests */ = {
+		A10000000000000000000402 /* watchusglowTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A10000000000000000000704 /* Build configuration list for PBXNativeTarget "catchmeintheairTests" */;
+			buildConfigurationList = A10000000000000000000704 /* Build configuration list for PBXNativeTarget "watchusglowTests" */;
 			buildPhases = (
 				A10000000000000000000512 /* Sources */,
 				A10000000000000000000502 /* Frameworks */,
@@ -118,11 +118,11 @@
 			);
 			fileSystemSynchronizedGroups = (
 				A10000000000000000000302 /* RealDebrid */,
-				A10000000000000000000303 /* catchmeintheairTests */,
+				A10000000000000000000303 /* watchusglowTests */,
 			);
-			name = catchmeintheairTests;
-			productName = catchmeintheairTests;
-			productReference = A10000000000000000000202 /* catchmeintheairTests.xctest */;
+			name = watchusglowTests;
+			productName = watchusglowTests;
+			productReference = A10000000000000000000202 /* watchusglowTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
@@ -143,7 +143,7 @@
 					};
 				};
 			};
-			buildConfigurationList = A10000000000000000000700 /* Build configuration list for PBXProject "catchmeintheair" */;
+			buildConfigurationList = A10000000000000000000700 /* Build configuration list for PBXProject "watchusglow" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -160,8 +160,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A10000000000000000000401 /* catchmeintheair */,
-				A10000000000000000000402 /* catchmeintheairTests */,
+				A10000000000000000000401 /* watchusglow */,
+				A10000000000000000000402 /* watchusglowTests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,7 +258,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "catch me in the air";
+				INFOPLIST_KEY_CFBundleDisplayName = "watch us glow";
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -279,7 +279,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "catch me in the air";
+				INFOPLIST_KEY_CFBundleDisplayName = "watch us glow";
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -325,7 +325,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A10000000000000000000700 /* Build configuration list for PBXProject "catchmeintheair" */ = {
+		A10000000000000000000700 /* Build configuration list for PBXProject "watchusglow" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A10000000000000000000710 /* Debug */,
@@ -334,7 +334,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A10000000000000000000703 /* Build configuration list for PBXNativeTarget "catchmeintheair" */ = {
+		A10000000000000000000703 /* Build configuration list for PBXNativeTarget "watchusglow" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A10000000000000000000720 /* Debug */,
@@ -343,7 +343,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A10000000000000000000704 /* Build configuration list for PBXNativeTarget "catchmeintheairTests" */ = {
+		A10000000000000000000704 /* Build configuration list for PBXNativeTarget "watchusglowTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A10000000000000000000730 /* Debug */,
